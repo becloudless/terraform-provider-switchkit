@@ -12,10 +12,11 @@ import (
 
 // The provider must stay board-agnostic: it talks to the common API and asks
 // the switch (capabilities) what it can do. Anything that depends on the board
-// belongs in the board driver. See AGENTS.md at the root of the repository.
+// belongs in the board driver, in github.com/becloudless/switchkit (see its
+// AGENTS.md).
 
-// boardIDs are the names that must not appear in provider code. Keep in sync
-// with the directories of boards/ (TestBoardListIsComplete checks it).
+// boardIDs are the names that must not appear in provider code. Add the id of
+// every new board of switchkit here.
 var boardIDs = []string{
 	"css106p", "css318g", "css328p", "css354", "css610g", "css610pi",
 	"sks3200", "zx-swtgw218as", "zxswtgw218as",
