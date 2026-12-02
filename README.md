@@ -8,6 +8,11 @@ the reason, never silently ignored. The boards are the ones of the
 [driver coverage](https://github.com/becloudless/switchkit#driver-coverage) of
 switchkit.
 
+Registry pages (documentation of every resource):
+
+- Terraform: https://registry.terraform.io/providers/becloudless/switchkit/latest
+- OpenTofu: https://search.opentofu.org/provider/becloudless/switchkit/latest
+
 ## Usage
 
 ```hcl
